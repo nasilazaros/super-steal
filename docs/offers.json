@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:55+00:00",
+ "updated": "2026-12-01T22:16+00:00",
  "offers": [
   {
    "title": "Deluxe Grana Padano Π.Ο.Π.",
@@ -892,7 +892,7 @@
    "url": "https://www.lidl-hellas.gr/p/favorina-panettone-me-stafides/p11140008"
   },
   {
-   "title": "Favorina Αμυγδαλόπαστα με επικάλυψη σοκολάτας",
+   "title": "FAVORINA Αμυγδαλόπαστα με επικάλυψη σοκολάτας",
    "price": 1.99,
    "packaging": "175 g",
    "when": "Στο κατάστημα",
@@ -912,7 +912,7 @@
    "url": "https://www.lidl-hellas.gr/p/favorina-troyfakia/p11137230"
   },
   {
-   "title": "Favorina Σοκολατένια Νομίσματα",
+   "title": "FAVORINA Σοκολατένια νομίσματα",
    "price": 1.99,
    "packaging": "150 g",
    "when": "Στο κατάστημα",
@@ -1062,14 +1062,14 @@
    "url": "https://www.lidl-hellas.gr/p/favorina-kyvakia-dominos-me-epikalypi-sokolatas/p11001889"
   },
   {
-   "title": "Favorina Μarshmallows έλατο",
+   "title": "FAVORINA Μarshmallows σχήμα έλατο",
    "price": 1.99,
    "packaging": "250 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 250.0,
    "price_kg": 7.96,
-   "url": "https://www.lidl-hellas.gr/p/favorina-marshmallows-elato/p11150550"
+   "url": "https://www.lidl-hellas.gr/p/favorina-marshmallows-scima-elato/p11150550"
   },
   {
    "title": "Favorina Speculοοs αμυγδάλου",
@@ -1172,14 +1172,14 @@
    "url": "https://www.lidl-hellas.gr/p/favorina-sokolatenies-figoyres/p11002810"
   },
   {
-   "title": "FAVORINA Mπισκότα ποικιλία",
+   "title": "FAVORINA Ποικιλία από εκλεκτά βουτήματα",
    "price": 6.99,
    "packaging": "2 x 250 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 500.0,
    "price_kg": 0.0,
-   "url": "https://www.lidl-hellas.gr/p/favorina-mpiskota-poikilia/p11003464"
+   "url": "https://www.lidl-hellas.gr/p/favorina-poikilia-apo-eklekta-voytimata/p11003464"
   },
   {
    "title": "FAVORINA Άγιος Βασίλης με σοκολάτακια",
