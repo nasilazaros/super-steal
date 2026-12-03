@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:16+00:00",
+ "updated": "2026-12-03T03:28+00:00",
  "offers": [
   {
    "title": "Deluxe Grana Padano Π.Ο.Π.",
@@ -313,12 +313,12 @@
   },
   {
    "title": "DELUXE Φρούτα με επικάλυψη σοκολάτας",
-   "price": 2.59,
+   "price": 3.49,
    "packaging": "Κάθε συσκ. 100 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 100.0,
-   "price_kg": 25.9,
+   "price_kg": 34.9,
    "url": "https://www.lidl-hellas.gr/p/deluxe-froyta-me-epikalypi-sokolatas/p11030444"
   },
   {
@@ -813,23 +813,33 @@
   },
   {
    "title": "FAVORINA Κουραμπιέδες",
-   "price": 4.39,
+   "price": 4.99,
    "packaging": "470 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 470.0,
-   "price_kg": 9.34,
+   "price_kg": 10.62,
    "url": "https://www.lidl-hellas.gr/p/favorina-koyrampiedes/p11526448"
   },
   {
    "title": "FAVORINA Μελομακάρονα",
-   "price": 7.39,
+   "price": 7.49,
    "packaging": "960 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 960.0,
-   "price_kg": 7.7,
+   "price_kg": 7.8,
    "url": "https://www.lidl-hellas.gr/p/favorina-melomakarona/p11150026"
+  },
+  {
+   "title": "FAVORINA Λέπκουχεν",
+   "price": 1.99,
+   "packaging": "",
+   "when": "Στο κατάστημα",
+   "loose": false,
+   "pack_g": null,
+   "price_kg": null,
+   "url": "https://www.lidl-hellas.gr/p/favorina-lepkoycen/p11005014"
   },
   {
    "title": "Favorina Γεμιστά σοκολατάκια με φιστίκι",
@@ -1104,7 +1114,7 @@
   {
    "title": "FAVORINA Χριστουγεννιάτικη κούπα με σοκολατάκια",
    "price": 5.49,
-   "packaging": "110 g",
+   "packaging": "Κάθε συσκ. 110 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 110.0,
@@ -1178,7 +1188,7 @@
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 500.0,
-   "price_kg": 0.0,
+   "price_kg": 13.98,
    "url": "https://www.lidl-hellas.gr/p/favorina-poikilia-apo-eklekta-voytimata/p11003464"
   },
   {
@@ -1214,7 +1224,7 @@
   {
    "title": "FAVORINA Λούτρινες κάλτσες με σοκολατάκια",
    "price": 4.99,
-   "packaging": "97 g",
+   "packaging": "Κάθε συσκ. 97 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 97.0,
@@ -1254,11 +1264,11 @@
   {
    "title": "FAVORINA Πραλίνες σοκολάτας συσκευασία παζλ",
    "price": 3.19,
-   "packaging": "Κάθε συσκ. 120g",
+   "packaging": "Κάθε συσκ. 120 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 120.0,
-   "price_kg": 0.0,
+   "price_kg": 26.58,
    "url": "https://www.lidl-hellas.gr/p/favorina-pralines-sokolatas-syskeyasia-pazl/p11219134"
   },
   {
@@ -1290,26 +1300,6 @@
    "pack_g": 100.0,
    "price_kg": 13.9,
    "url": "https://www.lidl-hellas.gr/p/favorina-mini-panetonne-me-kommatakia-sokolatas/p11115722"
-  },
-  {
-   "title": "FAVORINA Μπουκιές ξηρών καρπών με επικάλυψη σοκολάτας ποικιλία",
-   "price": null,
-   "packaging": "",
-   "when": "μόνο στο κατάστημα 26.11. - 02.12.",
-   "loose": false,
-   "pack_g": null,
-   "price_kg": null,
-   "url": "https://www.lidl-hellas.gr/p/favorina-mpoykies-xiron-karpon-me-epikalypi-sokolatas-poikilia/p11041461"
-  },
-  {
-   "title": "FAVORINA Αμυγδαλόπαστα με νουγκά (Ρολό από μαρτζιπάν γεμισμένο με κρέμα φουντουκιού και επικαλυμμένο με σοκολάτα γάλακτος)",
-   "price": 1.59,
-   "packaging": "100 g",
-   "when": "μόνο στο κατάστημα 26.11. - 02.12.",
-   "loose": false,
-   "pack_g": 100.0,
-   "price_kg": 15.9,
-   "url": "https://www.lidl-hellas.gr/p/favorina-amygdalopasta-me-noygka/p11008017001"
   },
   {
    "title": "FAVORINA Σοκολατένιος Άγιος Βασίλης",
