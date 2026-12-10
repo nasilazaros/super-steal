@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:39+00:00",
+ "updated": "2026-12-10T19:15+00:00",
  "offers": [
   {
    "title": "Deluxe Grana Padano Π.Ο.Π.",
@@ -663,32 +663,32 @@
   },
   {
    "title": "FAVORINA Κουραμπιέδες",
-   "price": 4.99,
+   "price": 3.95,
    "packaging": "470 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 470.0,
-   "price_kg": 10.62,
+   "price_kg": 8.4,
    "url": "https://www.lidl-hellas.gr/p/favorina-koyrampiedes/p11526448"
   },
   {
    "title": "FAVORINA Μελομακάρονα",
-   "price": 7.49,
+   "price": 6.65,
    "packaging": "960 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 960.0,
-   "price_kg": 7.8,
+   "price_kg": 6.93,
    "url": "https://www.lidl-hellas.gr/p/favorina-melomakarona/p11150026"
   },
   {
    "title": "FAVORINA Λέπκουχεν",
    "price": 1.99,
-   "packaging": "",
+   "packaging": "Κάθε συσκ. 200 g",
    "when": "Στο κατάστημα",
    "loose": false,
-   "pack_g": null,
-   "price_kg": null,
+   "pack_g": 200.0,
+   "price_kg": 9.95,
    "url": "https://www.lidl-hellas.gr/p/favorina-lepkoycen/p11005014"
   },
   {
@@ -964,7 +964,7 @@
   {
    "title": "FAVORINA Ποικιλία από εκλεκτά βουτήματα",
    "price": 6.99,
-   "packaging": "2 x 250 g",
+   "packaging": "500 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 500.0,
@@ -1054,11 +1054,11 @@
   {
    "title": "FAVORINA Λέπκουχεν καρδιά με γέμιση",
    "price": 3.49,
-   "packaging": "",
+   "packaging": "Κάθε συσκ.300 g",
    "when": "Στο κατάστημα",
    "loose": false,
-   "pack_g": null,
-   "price_kg": null,
+   "pack_g": 300.0,
+   "price_kg": 11.63,
    "url": "https://www.lidl-hellas.gr/p/favorina-lepkoycen-kardia-me-gemisi/p11001867"
   },
   {
