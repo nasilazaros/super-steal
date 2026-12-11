@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:15+00:00",
+ "updated": "2026-12-11T20:29+00:00",
  "offers": [
   {
    "title": "Deluxe Grana Padano Π.Ο.Π.",
@@ -30,16 +30,6 @@
    "pack_g": null,
    "price_kg": 22.99,
    "url": "https://www.lidl-hellas.gr/p/deluxe-prosoyto-parmas-p-o-p-kommati/p11277437"
-  },
-  {
-   "title": "DELUXE Λάδι τρούφας",
-   "price": 5.49,
-   "packaging": "250 ml",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 250.0,
-   "price_kg": 21.96,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-ladi-troyfas/p11253725"
   },
   {
    "title": "OCEAN SEA Γάμπαρη Αργεντινής Νο.2",
@@ -110,16 +100,6 @@
    "pack_g": 100.0,
    "price_kg": 31.9,
    "url": "https://www.lidl-hellas.gr/p/deluxe-tyri-parmigiano-reggiano-p-o-p-se-floides/p11000959"
-  },
-  {
-   "title": "DULANO SELECTION Σαλάμι αέρος Spianata Rossa ποικιλία",
-   "price": 2.99,
-   "packaging": "Κάθε συσκ. 120 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 120.0,
-   "price_kg": 24.92,
-   "url": "https://www.lidl-hellas.gr/p/dulano-selection-salami-aeros-spianata-rossa-poikilia/p11210006"
   },
   {
    "title": "DELUXE Nιόκι πατάτας γεμιστά (Νιόκι με γέμιση τυρί)",
@@ -302,36 +282,6 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-italiko-rizoto/p11008204"
   },
   {
-   "title": "Deluxe Ζαμπόν ωρίμανσης με ερυθρό οίνο Amarone",
-   "price": 2.69,
-   "packaging": "100 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 100.0,
-   "price_kg": 26.9,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-zampon-orimansis-me-erytro-oino-amarone/p11142322"
-  },
-  {
-   "title": "Deluxe Προσούτο Πάρμας Π.Ο.Π.",
-   "price": 6.99,
-   "packaging": "150 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 150.0,
-   "price_kg": 46.6,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-prosoyto-parmas-p-o-p/p11253803"
-  },
-  {
-   "title": "Τυρί πρόβειο ποικιλία",
-   "price": null,
-   "packaging": "",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": null,
-   "price_kg": null,
-   "url": "https://www.lidl-hellas.gr/p/tyri-proveio-poikilia/p11317261"
-  },
-  {
    "title": "Deluxe Χειροποίητη παραδοσιακή μπουγάτσα με κρέμα",
    "price": 2.19,
    "packaging": "500 g",
@@ -432,16 +382,6 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-toyrta/p11041298"
   },
   {
-   "title": "Confiserie Firenze Stollen με αμυγδαλόπαστα και ρούμι",
-   "price": 6.99,
-   "packaging": "600 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 600.0,
-   "price_kg": 11.65,
-   "url": "https://www.lidl-hellas.gr/p/confiserie-firenze-stollen-me-amygdalopasta-kai-roymi/p11001771"
-  },
-  {
    "title": "Deluxe Panettone με καραμέλα και επικάλυψη σοκολάτας",
    "price": 11.99,
    "packaging": "500 g",
@@ -450,16 +390,6 @@
    "pack_g": 500.0,
    "price_kg": 23.98,
    "url": "https://www.lidl-hellas.gr/p/deluxe-panettone-me-karamela-kai-epikalypi-sokolatas/p11082869"
-  },
-  {
-   "title": "DELUXE Τσουρέκι σοκολάτας με μαύρη επικάλυψη",
-   "price": 7.49,
-   "packaging": "500 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 500.0,
-   "price_kg": 14.98,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-tsoyreki-sokolatas-me-mayri-epikalypi/p11527322"
   },
   {
    "title": "MARIBEL Άλειμμα φιστικιού",
@@ -562,16 +492,6 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-stollen/p11685360"
   },
   {
-   "title": "DELUXE Άλειμμα κάστανο",
-   "price": 2.89,
-   "packaging": "370 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 370.0,
-   "price_kg": 7.81,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-aleimma-kastano/p11533682"
-  },
-  {
    "title": "DELUXE Κουραμπιέδες στρόγγυλοι",
    "price": 4.99,
    "packaging": "470 g",
@@ -580,16 +500,6 @@
    "pack_g": 470.0,
    "price_kg": 10.62,
    "url": "https://www.lidl-hellas.gr/p/deluxe-koyrampiedes-stroggyloi/p11811312"
-  },
-  {
-   "title": "DELUXE Ποικιλία αλλαντικών",
-   "price": 2.99,
-   "packaging": "120 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 120.0,
-   "price_kg": 24.92,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-poikilia-allantikon/p11210005"
   },
   {
    "title": "DELUXE Σαλάμι αέρος Chorizo σε φέτες",
@@ -622,16 +532,6 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-fileto-tonoy/p11000792"
   },
   {
-   "title": "FAVORINA Σιροπιαστά σε ταψάκι",
-   "price": 6.39,
-   "packaging": "Κάθε συσκ. 750g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 750.0,
-   "price_kg": 8.52,
-   "url": "https://www.lidl-hellas.gr/p/favorina-siropiasta-se-tapaki/p11711120"
-  },
-  {
    "title": "FAVORINA Αμυγδαλόπαστα",
    "price": null,
    "packaging": "",
@@ -650,16 +550,6 @@
    "pack_g": 200.0,
    "price_kg": 10.95,
    "url": "https://www.lidl-hellas.gr/p/favorina-mini-speculoos-poikilia/p11007545"
-  },
-  {
-   "title": "FAVORINA Μουσικές λούτρινες φιγούρες με σοκολατάκια",
-   "price": 8.99,
-   "packaging": "82 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 82.0,
-   "price_kg": 109.63,
-   "url": "https://www.lidl-hellas.gr/p/favorina-moysikes-loytrines-figoyres-me-sokolatakia/p11252018"
   },
   {
    "title": "FAVORINA Κουραμπιέδες",
@@ -690,16 +580,6 @@
    "pack_g": 200.0,
    "price_kg": 9.95,
    "url": "https://www.lidl-hellas.gr/p/favorina-lepkoycen/p11005014"
-  },
-  {
-   "title": "Favorina Γεμιστά σοκολατάκια με φιστίκι",
-   "price": 2.99,
-   "packaging": "200g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 200.0,
-   "price_kg": 14.95,
-   "url": "https://www.lidl-hellas.gr/p/favorina-gemista-sokolatakia-me-fistiki/p11147363"
   },
   {
    "title": "FAVORINA Panettone με κρέμα σοκολάτας",
@@ -862,16 +742,6 @@
    "url": "https://www.lidl-hellas.gr/p/favorina-kyvakia-dominos-me-epikalypi-sokolatas/p11001889"
   },
   {
-   "title": "Favorina Speculοοs αμυγδάλου",
-   "price": 2.29,
-   "packaging": "300 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 300.0,
-   "price_kg": 7.63,
-   "url": "https://www.lidl-hellas.gr/p/favorina-speculoos-amygdaloy/p11000056"
-  },
-  {
    "title": "FAVORINA Σοκολάτα γάλακτος με καραμέλα",
    "price": 0.99,
    "packaging": "100 g",
@@ -993,12 +863,12 @@
   },
   {
    "title": "FAVORINA Λούτρινες κάλτσες με σοκολατάκια",
-   "price": 4.99,
+   "price": 4.75,
    "packaging": "Κάθε συσκ. 97 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 97.0,
-   "price_kg": 51.44,
+   "price_kg": 48.97,
    "url": "https://www.lidl-hellas.gr/p/favorina-loytrines-kaltses-me-sokolatakia/p11252016"
   },
   {
@@ -1010,16 +880,6 @@
    "pack_g": null,
    "price_kg": null,
    "url": "https://www.lidl-hellas.gr/p/favorina-cristoygenniatikes-figoyres-poikilia/p11028810"
-  },
-  {
-   "title": "FAVORINA Μίνι σοκολατάκια",
-   "price": 2.19,
-   "packaging": "12 x 12,5 g",
-   "when": "Στο κατάστημα",
-   "loose": false,
-   "pack_g": 150.0,
-   "price_kg": 14.6,
-   "url": "https://www.lidl-hellas.gr/p/favorina-mini-sokolatakia/p11252019"
   },
   {
    "title": "FAVORINA Σοκολατένιος Άγιος Βασίλης",
