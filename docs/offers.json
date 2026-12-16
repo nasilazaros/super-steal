@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T20:27+00:00",
+ "updated": "2026-12-16T00:02+00:00",
  "offers": [
   {
-   "title": "Deluxe Grana Padano Π.Ο.Π.",
+   "title": "DELUXE Grana Padano Π.Ο.Π.",
    "price": null,
    "packaging": "",
    "when": "Στο κατάστημα",
@@ -22,7 +22,7 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-tyri-grana-padano-p-o-p/p11112519"
   },
   {
-   "title": "Deluxe Προσούτο Πάρμας Π.Ο.Π. κομμάτι",
+   "title": "DELUXE Προσούτο Πάρμας Π.Ο.Π. κομμάτι",
    "price": 22.99,
    "packaging": "Το κιλό",
    "when": "Στο κατάστημα",
@@ -52,17 +52,17 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-gemisto-malako-tyri-poikilia/p11041029"
   },
   {
-   "title": "Deluxe Τυρί Carembert από βουβαλίσιο γάλα",
+   "title": "DELUXE Βουβαλίσιο Camembert",
    "price": 4.99,
    "packaging": "250 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 250.0,
    "price_kg": 19.96,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-tyri-carembert-apo-voyvalisio-gala/p11031120"
+   "url": "https://www.lidl-hellas.gr/p/deluxe-voyvalisio-camembert/p11031120"
   },
   {
-   "title": "Deluxe Γιαούρτι με κρέμα κάστανο",
+   "title": "DELUXE Γιαούρτι με κρέμα κάστανο",
    "price": 2.19,
    "packaging": "2 x 140 g",
    "when": "Στο κατάστημα",
@@ -92,7 +92,7 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-eklekti-saltsa-tomatas-gia-zymarika-poikilia/p11029291"
   },
   {
-   "title": "Deluxe Τυρί Parmigiano Reggiano Π.Ο.Π. σε φλοίδες",
+   "title": "DELUXE Τυρί Parmigiano Reggiano Π.Ο.Π. σε φλοίδες",
    "price": 3.19,
    "packaging": "100 g",
    "when": "Στο κατάστημα",
@@ -122,7 +122,7 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-patates-ogkraten/p11002847011"
   },
   {
-   "title": "Deluxe Χωριάτικες ραβιόλες",
+   "title": "DELUXE Χωριάτικες ραβιόλες",
    "price": 3.69,
    "packaging": "500 g",
    "when": "Στο κατάστημα",
@@ -222,7 +222,7 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-froyta-me-epikalypi-sokolatas/p11030444"
   },
   {
-   "title": "Deluxe Σαλάμι ποικιλία",
+   "title": "DELUXE Σαλάμι ποικιλία",
    "price": 6.99,
    "packaging": "3 x 120 g",
    "when": "Στο κατάστημα",
@@ -282,7 +282,7 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-italiko-rizoto/p11008204"
   },
   {
-   "title": "Deluxe Χειροποίητη παραδοσιακή μπουγάτσα με κρέμα",
+   "title": "DELUXE Χειροποίητη παραδοσιακή μπουγάτσα με κρέμα",
    "price": 2.19,
    "packaging": "500 g",
    "when": "Στο κατάστημα",
@@ -292,7 +292,7 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-ceiropoiiti-paradosiaki-mpoygatsa-me-krema/p11031044"
   },
   {
-   "title": "Deluxe Βαλσάμικο με χυμό ρόδι",
+   "title": "DELUXE Βαλσάμικο με χυμό ρόδι",
    "price": 2.49,
    "packaging": "250 ml",
    "when": "Στο κατάστημα",
@@ -382,7 +382,7 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-toyrta/p11041298"
   },
   {
-   "title": "Deluxe Panettone με καραμέλα και επικάλυψη σοκολάτας",
+   "title": "DELUXE Panettone με καραμέλα και επικάλυψη σοκολάτας",
    "price": 11.99,
    "packaging": "500 g",
    "when": "Στο κατάστημα",
@@ -472,14 +472,14 @@
    "url": "https://www.lidl-hellas.gr/p/deluxe-nopa-girasoli-me-pesto-fistikioy/p11108950"
   },
   {
-   "title": "DELUXE Air-Dried Ζαμπόν ωρίμανσης",
+   "title": "DELUXE Ζαμπόν ωρίμανσης",
    "price": 22.49,
    "packaging": "1 Kg",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 1000.0,
    "price_kg": 22.49,
-   "url": "https://www.lidl-hellas.gr/p/deluxe-air-dried-zampon-orimansis/p11219232"
+   "url": "https://www.lidl-hellas.gr/p/deluxe-zampon-orimansis/p11219232"
   },
   {
    "title": "DELUXE Stollen",
@@ -682,7 +682,7 @@
    "url": "https://www.lidl-hellas.gr/p/favorina-lepkoycen-nyremvergis/p11006555001"
   },
   {
-   "title": "Favorina Speculoos με σοκολάτα",
+   "title": "FAVORINA Speculoos με σοκολάτα",
    "price": 1.99,
    "packaging": "125 g",
    "when": "Στο κατάστημα",
@@ -722,7 +722,7 @@
    "url": "https://www.lidl-hellas.gr/p/favorina-mini-panettone/p11140010"
   },
   {
-   "title": "Favorina Mini stollen βουτύρου με αμυγδαλόπαστα",
+   "title": "FAVORINA Mini stollen βουτύρου με αμυγδαλόπαστα",
    "price": 4.39,
    "packaging": "350 g",
    "when": "Στο κατάστημα",
