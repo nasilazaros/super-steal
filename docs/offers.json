@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:20+00:00",
+ "updated": "2026-12-19T09:52+00:00",
  "offers": [
   {
    "title": "DELUXE Grana Padano Π.Ο.Π.",
@@ -523,12 +523,12 @@
   },
   {
    "title": "FAVORINA Kυβάκια Dominos με επικαλυψη σοκολάτας",
-   "price": 3.49,
+   "price": 2.39,
    "packaging": "250 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 250.0,
-   "price_kg": 13.96,
+   "price_kg": 9.56,
    "url": "https://www.lidl-hellas.gr/p/favorina-kyvakia-dominos-me-epikalypi-sokolatas/p11001889"
   },
   {
@@ -643,22 +643,22 @@
   },
   {
    "title": "FAVORINA Γεμιστές πραλίνες",
-   "price": 9.99,
-   "packaging": "1 Kg",
+   "price": 7.99,
+   "packaging": "1 kg",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 1000.0,
-   "price_kg": 9.99,
+   "price_kg": 7.99,
    "url": "https://www.lidl-hellas.gr/p/favorina-gemistes-pralines/p11258069"
   },
   {
    "title": "FAVORINA Λέπκουχεν καρδιά με γέμιση",
-   "price": 3.49,
+   "price": 2.59,
    "packaging": "Κάθε συσκ.300 g",
    "when": "Στο κατάστημα",
    "loose": false,
    "pack_g": 300.0,
-   "price_kg": 11.63,
+   "price_kg": 8.63,
    "url": "https://www.lidl-hellas.gr/p/favorina-lepkoycen-kardia-me-gemisi/p11001867"
   },
   {
