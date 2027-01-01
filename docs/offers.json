@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:56+00:00",
+ "updated": "2027-01-01T12:12+00:00",
  "offers": [
   {
    "title": "DELUXE Τυρί Grana Padano Π.Ο.Π.",
@@ -25,7 +25,7 @@
    "title": "DELUXE Βουβαλίσιο Camembert",
    "price": 4.99,
    "packaging": "250 g",
-   "when": "μόνο στο κατάστημα 23.12. - 31.12.",
+   "when": "",
    "loose": false,
    "pack_g": 250.0,
    "price_kg": 19.96,
@@ -295,7 +295,7 @@
    "title": "DELUXE Ζαμπόν ωρίμανσης με μαχαίρι και βάση κοπής",
    "price": 22.49,
    "packaging": "1 Kg",
-   "when": "μόνο στο κατάστημα 23.12. - 31.12.",
+   "when": "",
    "loose": false,
    "pack_g": 1000.0,
    "price_kg": 22.49,
